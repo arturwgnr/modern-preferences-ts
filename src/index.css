@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+p {
+  margin-top: 0px;
+}
+
+h1 {
+  margin-bottom: 0px;
+}
+/* THEMES */
+body.light {
+  background: linear-gradient(135deg, #e7f9fc, #dfdfdf);
+  color: #4472a7;
+}
+
+body.dark {
+  background: linear-gradient(135deg, #222222, #121212);
+  color: #a17cc0;
+}
+
+body.default {
+  background: linear-gradient(135deg, #95af4c, #2e7d32);
+  color: #e4e4e4;
+}
+
+/* CARD */
+.app-container {
+  width: 100%;
+  max-width: 420px;
+  padding: 1rem;
+}
+
+.card {
+  width: 380px;
+  height: 300px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* TEXT */
+.title {
+  font-size: 2.4rem;
+  margin-bottom: 0.3rem;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin-bottom: 2rem;
+  opacity: 0.85;
+}
+
+/* SELECTORS */
+.selectors {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: left;
+  color: inherit;
+}
+
+select {
+  margin-top: 0.4rem;
+  padding: 0.6rem;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  transition: border 0.3s ease, background 0.3s ease;
+}
+
+select:hover {
+  border-color: #646cff;
+  background: rgba(100, 108, 255, 0.1);
+}
+
+select:focus {
+  outline: none;
+  border-color: #646cff;
+  box-shadow: 0 0 0 2px rgba(100, 108, 255, 0.4);
+}
